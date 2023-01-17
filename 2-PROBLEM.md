@@ -6,19 +6,26 @@ Semi-Automatic cardsheet cutting machine
 ## 2.1 Questions and Answers ## 
 |sl.no|Questions|answers|objetive|function|Constraints|
 |-----|---------|-------|--------|--------|-----------|
-|1|what is your budget?|less than3000rs|-|-|yes|
-|2|what is the size of the machine should be?|2ft*2ft|-|-|yes|
-|3|What size of card sheet it cut?|a3,a4,a6|-|-|yes|
-|4|What type of machine you need?|semi automatic|yes|-|-|
-|5|it should be portable or fixed?|portable|yes|-|-|
-|6|Does you need any indications?| Yes|-|yes|-|
-|7|Do you need any sensor?|yes|-|yes|-|
-|8|How many cardsheet it should cut per minute|it should cut atleast 2 to 3 pieces|-|-|yes|
-|9|what should be the weight of the machine?|5kg|-|-|yes|
-|10|What should be the thickness of cardsheet|it should be 1.6mm|-|-|yes|
-|11|Whether it should contain storage?|yes|yes|-|-|
-|12|How many machines do you need?|1|-|-|yes|
-## 2.2.Basic Survey and requirements ## 
+|1|which  type of machine do you need|cardsheet cutting machine|yes|-|-|
+|2|what type of machine do you need automatic or semiautomatic|semiautomatic|yes|-|-|
+|3|what should be the size of machine|2ft*2ft*2ft|-|-|yes|
+|4|what is your budget?|less then 4000rs|-|-|yes|
+|5|what should be the thickness of cardsheet |0.05mm to 0.10mm|-|-|yes|
+|6|It should be portable or fixed?|portable|yes|-|-|
+|7|Do you need any indications when machine is on or off?|yes|-|yes|-|
+|8|In what size should the cardsheet be cut?|a2,a4,a6|-|-|yes||
+|9|How many cardsheet it should cut per minute|it should cut atleast 2-3 pieces per minute|-|-|yes|
+|10|what should be the weight of the machine?|5kg|-|-|yes|
+|11|Do you need any sensor?|yes|-|yes|-|
+|12|whether it should contain storage?|yes|yes|-|-|
+|13|Do you need any indication when cardsheet get cuts?|yes|-|yes|-|
+|14|what  all things need to display on the screen before cutting the cardsheet |size of cardsheet and pieces|-|yes|-|
+|15|whether it should cut fixed size of cardsheet or manually input through screen|manually input through screen|-|yes|-|
+|16|which type of blade you require|sharp and standard|yes|-|-|
+|17|How many such machines do you need?|only 1|-|-|yes|
+|18|Does it need any sensor to sense the paper|yes|-|yes|-|
+
+## 2.2 Basic Survey and requirements ## 
  
 |SL.no |Observations from Surveys| Requirements|
 |------|-------------------------|------------|
