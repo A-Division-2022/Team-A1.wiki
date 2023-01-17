@@ -36,16 +36,17 @@ Semi-Automatic cardsheet cutting machine
 ## 2.3.1 IDEMTIFIYING CLIENT'S OBJECTIVE##
 |SL.no|objective|
 |-----|---------|
-|1|automatic card sheet cutting machine|
-|2|use the electric City as power supply|
-|3|use the base as wood|
+|1|Automatic card sheet cutting machine|
+|2|Standard and sharp blade|
+|3|Portable|
+|4|Storage |
 ## 2.3.2 PROBLEM DEFINITION
 # VERSION 1
-College Xerox centre need a automatic card sheet cutting machine it use the electric city as power supply and base is made of wood 
+college zerox centre need a automatic card sheet cutting machine it use the electric city as power supply and base is made of wood 
 ## 2.4.1 IDENTIFIYING CONSTRAINTS##
 |SL.no|Constraints|
 |-----|-----------|
-|1|budget is less than 3000|
+|1|budget is less than 3500rs|
 |2|the volume of the machine is 1ft×1ft|
 |3|enter size of card sheet|
 |4|Weight of machine is 1-2kg|
