@@ -1,4 +1,3 @@
-
 # PROBLEM STATEMENT
 College Zerox center is in need of cardsheet cutting machine which cuts the cardsheet of required size
 
