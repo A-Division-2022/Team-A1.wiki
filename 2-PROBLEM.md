@@ -33,7 +33,7 @@ Semi-Automatic cardsheet cutting machine
 |3. | Size | It should cover the required area|
 |4. | Cost | It should be within budget|
 |5. | Design | It should be attractive
-## 2.3.1 IDEMTIFIYING CLIENT'S OBJECTIVE
+## 2.3.1 IDENTIFYING CLIENT'S OBJECTIVE
 |SL.no|objective|
 |-----|---------|
 |1|Semi Automatic card sheet cutting machine|
@@ -42,27 +42,31 @@ Semi-Automatic cardsheet cutting machine
 |4|Storage |
 ## 2.3.2 PROBLEM DEFINITION
 # VERSION 1
-college zerox centre need a Semi automatic card sheet cutting machine it use the electric city as power supply and base is made of wood 
+Design a Semi automatic cardsheet cutting machine it should be portable and eco friendly the machine should contain storage for cardsheets 
 ## 2.4.1 IDENTIFIYING CONSTRAINTS
 |SL.no|Constraints|
 |-----|-----------|
-|1|budget is less than 3500rs|
-|2|the volume of the machine is 1ft×1ft|
-|3|enter size of card sheet|
+|1|Budget is less than 4000rs|
+|2|the volume of the machine is 2ft×2ft|
+|3|Machine should cut A2,A4,A6 size of cardsheets|
 |4|Weight of machine is 5kg|
-|5|one blade use|
+|5|Machine should cut 2 to 3 pieces of cardsheets per minute|
+|6|Thickness of cardsheet should be 0.05mm to 0.1mm|
 ## 2.4.2 PROBLEM DEFINITION 
 ## VERSION 2
-College Xerox centre need a automatic card sheet cutting machine it use the electric city as power supply it budget is less than the 3000.macine cut enter size of the card sheet and it's weight is 1-2kg it as only one blade 
+Design a semi automatic cardsheet cutting machine which should be safe cutting process it should be portable and eco friendly the machine should contain storage for cardsheets and it should be 2ft-2ft it should cut 2 to 3 pieces of cardsheets per minute and budget should be under 4000rs and machine should cut A4 size cardsheets weight should be nearly 5kg
 ## 2.5.1 IDENTIFIYING FUNCTIONS
 |SL.no|function|
 |-----|--------|
-|1|it should portable |
-|2| indicating after completing cutting card sheet| 
-|3| display the number of card sheet Cut|
-|4|shows cutting place before cutting|
+|1|cut the card sheet|
+|2| Indicate that process has been started and also after cutting the cardsheet| 
+|3| Display the number of cardsheet which is Cut|
+|4| It should need sensor to sense the paper|
 ## 2.5.2 PROBLEM DEFINITION 
 ## VERSION 3
-College Xerox centre need a automatic card sheet cutting machine it use the electric city as power supply  it budget is less than the 3000.macine cut enter size of the card sheet and it's weight is 1-2kg it as only one.it should be portable and displaye the number of card sheet Cut and it shows cutting place before cutting 
-## 2.6 PROBLEM DEFINITION 
-College Xerox centre need a automatic card sheet cutting machine it use the electric city as power supply  it budget is less than the 3000.macine cut enter size of the card sheet and it's weight is 1-2kg it as only one.it should be portable and displaye the number of card sheet Cut and it shows cutting place before cutting to make tha cover of the assignment 
+Design a semi automatic cardsheet cutting machine which should be safe cutting process it should be portable and eco friendly the machine should contain storage for cardsheets and it should be 2ft-2ft it should cut 2 to 3 pieces of cardsheets per minute Machine should indicate when the process has been started and after cutting the process is completed and it should not cut when the cardsheets are empty in machines
+##2.6 PROBLEM DEFINITION
+Design a semi automatic cardsheet cutting machine which should be safe cutting process it should be portable and eco friendly the machine should contain storage for cardsheets and it should be 2ft-2ft it should cut 2 to 3 pieces of cardsheets per minute and budget should be under 4000rs and it should cut A4 size cardsheets and Machine should indicate when the process has been started and after cutting the process is completed and it should not cut when the cardsheets are empty in machines and prevents operator injuries while the blade is cutting cardsheet 
+
+
+
