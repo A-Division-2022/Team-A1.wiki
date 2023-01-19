@@ -42,7 +42,7 @@ Semi-Automatic cardsheet cutting machine
 |4|Storage |
 ## 2.3.2 PROBLEM DEFINITION
 # VERSION 1
-Design a Semi automatic cardsheet cutting machine it should be portable and eco friendly the machine should contain storage for cardsheets 
+Design a Semi automatic cardsheet cutting machine it should be portable and eco friendly the machine should contain storage for cardsheets.
 ## 2.4.1 IDENTIFIYING CONSTRAINTS
 |SL.no|Constraints|
 |-----|-----------|
@@ -54,7 +54,7 @@ Design a Semi automatic cardsheet cutting machine it should be portable and eco 
 |6|Thickness of cardsheet should be 0.05mm to 0.1mm|
 ## 2.4.2 PROBLEM DEFINITION 
 ## VERSION 2
-Design a semi automatic cardsheet cutting machine which should be safe cutting process it should be portable and eco friendly the machine should contain storage for cardsheets and it should be 2ft-2ft it should cut 2 to 3 pieces of cardsheets per minute and budget should be under 4000rs and machine should cut A4 size cardsheets weight should be nearly 5kg
+Design a semi automatic cardsheet cutting machine which should be operating safely and it should be portable and eco friendly.the machine should contain storage for cardsheets and it should be in size 2ft-2ft-2ft. it should cut 2 to 3 pieces of cardsheets per minute and budget should be under 4000rs. machine should cut A4 size cardsheets and weight should be nearly 5kg.
 ## 2.5.1 IDENTIFIYING FUNCTIONS
 |SL.no|function|
 |-----|--------|
@@ -64,9 +64,9 @@ Design a semi automatic cardsheet cutting machine which should be safe cutting p
 |4| It should need sensor to sense the paper|
 ## 2.5.2 PROBLEM DEFINITION 
 ## VERSION 3
-Design a semi automatic cardsheet cutting machine which should be safe cutting process it should be portable and eco friendly the machine should contain storage for cardsheets and it should be 2ft-2ft it should cut 2 to 3 pieces of cardsheets per minute Machine should indicate when the process has been started and after cutting the process is completed and it should not cut when the cardsheets are empty in machines
-##2.6 PROBLEM DEFINITION
-Design a semi automatic cardsheet cutting machine which should be safe cutting process it should be portable and eco friendly the machine should contain storage for cardsheets and it should be 2ft-2ft it should cut 2 to 3 pieces of cardsheets per minute and budget should be under 4000rs and it should cut A4 size cardsheets and Machine should indicate when the process has been started and after cutting the process is completed and it should not cut when the cardsheets are empty in machines and prevents operator injuries while the blade is cutting cardsheet 
+Design a semi automatic cardsheet cutting machine which should be operating safely and it should be portable and eco friendly. the machine should contain storage for cardsheets and it should be in size 2ft-2ft-2ft. it should cut 2 to 3 pieces of cardsheets per minute and  Machine should indicate when the process has been started and  after cutting the process is completed and it should not cut when the cardsheets are empty in machines.
+## 2.6 PROBLEM DEFINITION
+Design a semi automatic cardsheet cutting machine which should be operating safely and it should be portable and eco friendly. the machine should contain storage for cardsheets and it should be in size 2ft-2ft-2ft. it should cut 2 to 3 pieces of cardsheets per minute and budget should be under 4000rs and it should cut A4 size cardsheets. Machine should indicate when the process has been started and after cutting the process is completed and it should not cut when the cardsheets are empty in machines and prevents operator injuries while the blade is cutting cardsheet.
 
 
 
