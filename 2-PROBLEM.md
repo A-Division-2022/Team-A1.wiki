@@ -25,7 +25,7 @@ Semi-Automatic cardsheet cutting machine
 |17|How many such machines do you need?|only 1|-|-|yes|
 |18|Does it need any sensor to sense the paper|yes|-|yes|-|
 
-## 2.2 BASIC SURVEY AND REQUIREMENTS## 
+## 2.2 BASIC SURVEY AND REQUIREMENTS
  |SL.no |Observations from Surveys| Requirements|
 |------|-------------------------|------------|
 |1. |card sheet cutting machine|it should be automatic|
@@ -33,7 +33,7 @@ Semi-Automatic cardsheet cutting machine
 |3. | Size | It should cover the required area|
 |4. | Cost | It should be within budget|
 |5. | Design | It should be attractive
-## 2.3.1 IDEMTIFIYING CLIENT'S OBJECTIVE##
+## 2.3.1 IDEMTIFIYING CLIENT'S OBJECTIVE
 |SL.no|objective|
 |-----|---------|
 |1|Semi Automatic card sheet cutting machine|
@@ -43,7 +43,7 @@ Semi-Automatic cardsheet cutting machine
 ## 2.3.2 PROBLEM DEFINITION
 # VERSION 1
 college zerox centre need a Semi automatic card sheet cutting machine it use the electric city as power supply and base is made of wood 
-## 2.4.1 IDENTIFIYING CONSTRAINTS##
+## 2.4.1 IDENTIFIYING CONSTRAINTS
 |SL.no|Constraints|
 |-----|-----------|
 |1|budget is less than 3500rs|
@@ -64,5 +64,5 @@ College Xerox centre need a automatic card sheet cutting machine it use the elec
 ## 2.5.2 PROBLEM DEFINITION 
 ## VERSION 3
 College Xerox centre need a automatic card sheet cutting machine it use the electric city as power supply  it budget is less than the 3000.macine cut enter size of the card sheet and it's weight is 1-2kg it as only one.it should be portable and displaye the number of card sheet Cut and it shows cutting place before cutting 
-## 2.6 PROBLEM DEFINITION ##
+## 2.6 PROBLEM DEFINITION 
 College Xerox centre need a automatic card sheet cutting machine it use the electric city as power supply  it budget is less than the 3000.macine cut enter size of the card sheet and it's weight is 1-2kg it as only one.it should be portable and displaye the number of card sheet Cut and it shows cutting place before cutting to make tha cover of the assignment 
