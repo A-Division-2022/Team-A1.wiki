@@ -1,6 +1,6 @@
-# NEED STATEMENT
+# Problem definition
 Semi-Automatic cardsheet cutting machine
-# PROBLEM STATEMENT
+# NEED STATEMENT
 College Zerox center is in need of cardsheet cutting machine which cuts the cardsheet of required size
 
 ## 2.1 QUESTIONS AND ANSWERS ## 
