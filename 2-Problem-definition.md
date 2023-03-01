@@ -13,12 +13,12 @@ College Zerox center is in need of cardsheet cutting machine which cuts the card
 |5|what should be the thickness of cardsheet |0.05mm to 0.10mm|-|-|yes|
 |6|It should be portable or fixed?|portable|yes|-|-|
 |7|Do you need any indications when machine is on or off?|yes|-|yes|-|
-|8|In what size should the cardsheet be cut?|a2,a4,a6|-|-|yes||
+|8|In what size should the cardsheet be cut?|A2,A4,A6|-|-|yes||
 |9|How many cardsheet it should cut per minute|it should cut atleast 2-3 pieces per minute|-|-|yes|
 |10|what should be the weight of the machine?|5kg|-|-|yes|
 |11|Do you need any sensor?|yes|-|yes|-|
 |12|whether it should contain storage?|yes|yes|-|-|
-|13|Do you need any indication when cardsheet get cuts?|yes|-|yes|-|
+|13|Do you need any indication when cardsheet get cut?|yes|-|yes|-|
 |14|what  all things need to display on the screen before cutting the cardsheet |size of cardsheet and pieces|-|yes|-|
 |15|whether it should cut fixed size of cardsheet or manually input through screen|manually input through screen|-|yes|-|
 |16|which type of blade you require|sharp and standard|yes|-|-|
