@@ -8,7 +8,7 @@ College Zerox center is in need of cardsheet cutting machine which cuts the card
 |-----|---------|-------|--------|--------|-----------|
 |1|which  type of machine do you need|cardsheet cutting machine|yes|-|-|
 |2|what type of machine do you need automatic or semiautomatic|semiautomatic|yes|-|-|
-|3|what should be the size of machine|2ft*2ft*2ft|-|-|yes|
+|3|what should be the size of machine|2ft/2ft/2ft|-|-|yes|
 |4|what is your budget?|less then 4000rs|-|-|yes|
 |5|what should be the thickness of cardsheet |0.05mm to 0.10mm|-|-|yes|
 |6|It should be portable or fixed?|portable|yes|-|-|
