@@ -1,40 +1,40 @@
 # Problem definition
-Semi-Automatic cardsheet cutting machine
+Semi-Automatic Card Sheet Cutting Machine
 # NEED STATEMENT
-College Zerox center is in need of cardsheet cutting machine which cuts the cardsheet of required size
+College Zerox center is in need of card sheet cutting machine which cuts the card sheet of required size
 
 ## 2.1 QUESTIONS AND ANSWERS ## 
-|sl.no|Questions|answers|objetive|function|Constraints|
+|sl.no|Questions|Answers|Objetive|Function|Constraints|
 |-----|---------|-------|--------|--------|-----------|
-|1|which  type of machine do you need|cardsheet cutting machine|yes|-|-|
-|2|what type of machine do you need automatic or semiautomatic|semiautomatic|yes|-|-|
-|3|what should be the size of machine|2ft/2ft/2ft|-|-|yes|
-|4|what is your budget?|less then 4000rs|-|-|yes|
-|5|what should be the thickness of cardsheet |0.05mm to 0.10mm|-|-|yes|
-|6|It should be portable or fixed?|portable|yes|-|-|
-|7|Do you need any indications when machine is on or off?|yes|-|yes|-|
-|8|In what size should the cardsheet be cut?|A2,A4,A6|-|-|yes||
-|9|How many cardsheet it should cut per minute|it should cut atleast 2-3 pieces per minute|-|-|yes|
-|10|what should be the weight of the machine?|5kg|-|-|yes|
-|11|Do you need any sensor?|yes|-|yes|-|
-|12|whether it should contain storage?|yes|yes|-|-|
-|13|Do you need any indication when cardsheet get cut?|yes|-|yes|-|
-|14|what  all things need to display on the screen before cutting the cardsheet |size of cardsheet and pieces|-|yes|-|
-|15|whether it should cut fixed size of cardsheet or manually input through screen|manually input through screen|-|yes|-|
-|16|which type of blade you require|sharp and standard|yes|-|-|
-|17|How many such machines do you need?|only 1|-|-|yes|
-|18|Does it need any sensor to sense the paper|yes|-|yes|-|
+|1|Which  type of machine do you need|Cardsheet cutting machine|Yes|-|-|
+|2|What type of machine do you need automatic or semiautomatic|Semiautomatic|Yes|-|-|
+|3|What should be the size of machine|2ft/2ft/2ft|-|-|yes|
+|4|What is your budget?|less then 4000rs|-|-|yes|
+|5|what should be the thickness of cardsheet |0.05mm to 0.10mm|-|-|Yes|
+|6|It should be portable or fixed?|Portable|Yes|-|-|
+|7|Do you need any indications when machine is on or off?|Yes|-|Yes|-|
+|8|In what size should the cardsheet be cut?|A2,A4,A6|-|-|Yes||
+|9|How many cardsheet it should cut per minute|It should cut atleast 2-3 pieces per minute|-|-|Yes|
+|10|what should be the weight of the machine?|5kg|-|-|Yes|
+|11|Do you need any sensor?|Yes|-|Yes|-|
+|12|whether it should contain storage?|Yes|Yes|-|-|
+|13|Do you need any indication when cardsheet get cut?|Yes|-|Yes|-|
+|14|what  all things need to display on the screen before cutting the cardsheet |Size of cardsheet and pieces|-|Yes|-|
+|15|whether it should cut fixed size of cardsheet or manually input through screen|Manually input through screen|-|Yes|-|
+|16|which type of blade you require|Sharp and standard|Yes|-|-|
+|17|How many such machines do you need?|Only 1|-|-|Yes|
+|18|Does it need any sensor to sense the paper|Yes|-|Yes|-|
 
 ## 2.2 BASIC SURVEY AND REQUIREMENTS
  |SL.no |Observations from Surveys| Requirements|
 |------|-------------------------|------------|
-|1. |card sheet cutting machine|it should be automatic|
+|1. |Card sheet cutting machine|It should be automatic|
 |2. | Weight | It should be light in weight|
 |3. | Size | It should cover the required area|
 |4. | Cost | It should be within budget|
 |5. | Design | It should be attractive
 ## 2.3.1 IDENTIFYING CLIENT'S OBJECTIVE
-|SL.no|objective|
+|SL.no|Objective|
 |-----|---------|
 |1|Semi Automatic card sheet cutting machine|
 |2|Standard and sharp blade|
@@ -58,7 +58,7 @@ Design a semi automatic cardsheet cutting machine which should be operating safe
 ## 2.5.1 IDENTIFIYING FUNCTIONS
 |SL.no|function|
 |-----|--------|
-|1|cut the card sheet|
+|1|Cut the card sheet|
 |2| Indicate that process has been started and also after cutting the cardsheet| 
 |3| Display the number of cardsheet which is Cut|
 |4| It should need sensor to sense the paper|
